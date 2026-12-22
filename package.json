@@ -54,7 +54,7 @@
   "sideEffects": false,
   "scripts": {
     "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
-    "build": "node init && npm run clean && npm run data:manifest && tsup && tsc -p tsconfig.build.json --emitDeclarationOnly && npm run copy:data",
+    "build": "npm run clean && npm run data:manifest && tsup && tsc -p tsconfig.build.json --emitDeclarationOnly && npm run copy:data",
     "copy:data": "node scripts/copy-data.cjs",
     "data:manifest": "node scripts/generate-manifest.cjs",
     "typecheck": "tsc --noEmit",
